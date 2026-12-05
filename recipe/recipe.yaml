@@ -59,7 +59,7 @@ source:
     target_directory: openvino
 
 build:
-  number: 0
+  number: 1
   skip: not linux64
   script:
     file: build.sh
